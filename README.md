@@ -1,6 +1,5 @@
 # Zoldseg-Gyumolcs-nagyker
 Minta projektfeladat (órai munka)
-#
 # Feladatok:
 ### A projekt célja:
 
